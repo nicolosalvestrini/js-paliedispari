@@ -31,4 +31,9 @@ function sommaDeiNumeri (numero,numeroMacchina) {
 
 const totale = sommaDeiNumeri(numeroUtente,sceltaMacchina)
 //dichiarazione di chi ha vinto
+if (pariODispari === totale) {
+    console.log("HAI VINTO")
+} else if (pariODispari !== totale) {
+    console.log("HANNO VINTO LE MACCHINE")
+}
 
